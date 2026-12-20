@@ -83,15 +83,22 @@ cs181-website-2602958/
 
 ## Screenshots
 
-(add the desktop, mobile and validator screenshots here)
+Desktop (1280px):
+
+![Desktop screenshot](images/screenshot-desktop.png)
+
+Mobile (390px):
+
+![Mobile screenshot](images/screenshot-mobile.png)
 
 ## Testing
 
-- Microsoft Edge and Firefox on Windows
-- DevTools device mode at 360px, 600px and 900px widths
-- Served with Live Server while developing (`fetch` does not work from
-  `file://` addresses)
-- W3C validator: no errors on any page
+- Microsoft Edge on Windows (headless screenshots)
+- DevTools device mode at 360px, 600px and 900px widths; no horizontal
+  scrolling at 360px
+- Served with a local web server while developing (`fetch` does not work
+  from `file://` addresses)
+- `html-validate`: no errors on any page
 
 ## Credits
 

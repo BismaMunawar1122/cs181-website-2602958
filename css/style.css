@@ -24,6 +24,20 @@
   --font-display: "Fraunces", Georgia, serif;
 }
 
+/* Dark theme: the same variables, swapped values */
+.dark {
+  --cream: #191612;
+  --paper: #23201b;
+  --ink: #f3ead9;
+  --ink-soft: #b8ab97;
+  --terracotta: #e57d57;
+  --terracotta-dark: #f09a78;
+  --teal: #58b3ac;
+  --mustard: #e9bd63;
+  --line: #3a342c;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
 /* ---------- Reset and base ---------- */
 *,
 *::before,

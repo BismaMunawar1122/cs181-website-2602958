@@ -168,3 +168,12 @@ filterButtons.forEach((button) => {
     renderGallery();
   });
 });
+
+/* ---------- Gallery: live search ---------- */
+const searchInput = $('#search');
+if (searchInput) {
+  searchInput.addEventListener('input', () => {
+    galleryState.term = searchInput.value.trim().toLowerCase();
+    renderGallery();
+  });
+}

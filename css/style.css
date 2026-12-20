@@ -1,0 +1,51 @@
+/* =========================================================
+   Boredom Lab - stylesheet
+   Mobile-first: the base rules target small phones and the
+   media queries at the bottom scale things up for tablets
+   and desktops.
+   ========================================================= */
+
+/* ---------- Design tokens ---------- */
+:root {
+  --cream: #faf3e7;
+  --paper: #fffdf8;
+  --ink: #2b2118;
+  --ink-soft: #6b5d4d;
+  --terracotta: #c65f3c;
+  --terracotta-dark: #a34a2c;
+  --teal: #2a7f7a;
+  --mustard: #e0a83c;
+  --line: #e7d9c2;
+  --shadow: 0 10px 30px rgba(43, 33, 24, 0.08);
+  --radius: 16px;
+  --radius-small: 10px;
+  --max-width: 1100px;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+/* ---------- Reset and base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--cream);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}

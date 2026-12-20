@@ -293,3 +293,133 @@ nav > ul {
 .text-link {
   font-weight: 600;
 }
+
+/* ---------- Panels and sections ---------- */
+.page-intro {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem 1rem 0;
+}
+
+.panel {
+  max-width: var(--max-width);
+  margin: 1.2rem auto;
+  padding: 1.4rem;
+  background-color: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.panel-note {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.about-grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.about-grid img {
+  border-radius: var(--radius-small);
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding: 1rem 1.2rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  background-color: var(--cream);
+  border-left: 4px solid var(--mustard);
+  border-radius: var(--radius-small);
+}
+
+blockquote::before {
+  content: "\201C";
+  margin-right: 0.15rem;
+  font-size: 1.6rem;
+  line-height: 0;
+  color: var(--terracotta);
+}
+
+blockquote p {
+  display: inline;
+  margin: 0;
+}
+
+blockquote footer {
+  margin-top: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  font-size: 0.95rem;
+  border-collapse: collapse;
+}
+
+caption {
+  padding-bottom: 0.5rem;
+  font-size: 0.85rem;
+  text-align: left;
+  color: var(--ink-soft);
+}
+
+th,
+td {
+  padding: 0.6rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+thead th {
+  color: var(--ink);
+  background-color: var(--mustard);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--cream);
+}
+
+/* ---------- Lists ---------- */
+.steps {
+  padding-left: 1.4rem;
+}
+
+.steps li {
+  margin-bottom: 0.4rem;
+}
+
+.steps li::marker {
+  font-weight: 700;
+  color: var(--terracotta);
+}
+
+.checklist {
+  padding: 0;
+  list-style: none;
+}
+
+.checklist li {
+  position: relative;
+  margin-bottom: 0.4rem;
+  padding-left: 1.5rem;
+}
+
+.checklist li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+  color: var(--teal);
+}

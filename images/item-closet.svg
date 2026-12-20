@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img">
+  <title>An open closet displaying quirky objects like museum exhibits</title>
+  <rect width="480" height="360" fill="#faf3e7"/>
+  <circle cx="70" cy="80" r="55" fill="#e0a83c" opacity="0.3"/>
+  <rect x="100" y="40" width="280" height="280" rx="12" fill="#fffdf8" stroke="#2b2118" stroke-width="8"/>
+  <line x1="100" y1="140" x2="380" y2="140" stroke="#2b2118" stroke-width="6"/>
+  <line x1="100" y1="240" x2="380" y2="240" stroke="#2b2118" stroke-width="6"/>
+  <path d="M140 100h40l-6 32h-28z" fill="#e0a83c"/>
+  <rect x="138" y="130" width="44" height="10" rx="4" fill="#2b2118"/>
+  <circle cx="220" cy="116" r="20" fill="#fffdf8" stroke="#2b2118" stroke-width="5"/>
+  <line x1="220" y1="116" x2="220" y2="104" stroke="#2b2118" stroke-width="4"/>
+  <line x1="220" y1="116" x2="230" y2="120" stroke="#2b2118" stroke-width="4"/>
+  <rect x="280" y="88" width="44" height="52" rx="8" fill="#cfe7e4" stroke="#2b2118" stroke-width="5"/>
+  <circle cx="295" cy="120" r="6" fill="#c65f3c"/>
+  <circle cx="310" cy="110" r="5" fill="#2a7f7a"/>
+  <rect x="130" y="196" width="70" height="14" rx="5" fill="#2a7f7a"/>
+  <rect x="136" y="182" width="62" height="14" rx="5" fill="#c65f3c"/>
+  <rect x="132" y="168" width="66" height="14" rx="5" fill="#e0a83c"/>
+  <path d="M250 238c-18-22-12-46 6-52 10 20 8 38-6 52z" fill="#2a7f7a"/>
+  <path d="M252 238c18-20 14-44-4-52-11 19-10 37 4 52z" fill="#2a7f7a"/>
+  <path d="M236 238h32l-6 26h-20z" fill="#c65f3c"/>
+  <rect x="300" y="200" width="40" height="40" rx="6" fill="#e0a83c"/>
+  <circle cx="320" cy="220" r="10" fill="#faf3e7"/>
+  <rect x="140" y="268" width="200" height="8" rx="4" fill="#e7d9c2"/>
+</svg>

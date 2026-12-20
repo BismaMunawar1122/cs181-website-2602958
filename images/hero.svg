@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img">
+  <title>A lab desk with paint beakers, books, a board game and headphones</title>
+  <rect width="800" height="450" fill="#faf3e7"/>
+  <circle cx="650" cy="120" r="95" fill="#e0a83c" opacity="0.35"/>
+  <circle cx="130" cy="330" r="80" fill="#2a7f7a" opacity="0.18"/>
+  <rect x="60" y="350" width="680" height="22" rx="11" fill="#2b2118"/>
+  <rect x="120" y="372" width="18" height="50" rx="6" fill="#2b2118"/>
+  <rect x="662" y="372" width="18" height="50" rx="6" fill="#2b2118"/>
+  <rect x="105" y="322" width="130" height="18" rx="6" fill="#c65f3c"/>
+  <rect x="115" y="304" width="118" height="18" rx="6" fill="#2a7f7a"/>
+  <rect x="110" y="286" width="124" height="18" rx="6" fill="#e0a83c"/>
+  <path d="M382 152h36v64l30 62a25 25 0 0 1-22 37h-52a25 25 0 0 1-22-37l30-62z" fill="#cfe7e4" stroke="#2b2118" stroke-width="6"/>
+  <path d="M368 282h64l12 24a20 20 0 0 1-18 29h-64a20 20 0 0 1-18-29z" fill="#c65f3c"/>
+  <rect x="374" y="144" width="52" height="12" rx="6" fill="#2b2118"/>
+  <circle cx="392" cy="296" r="5" fill="#e0a83c"/>
+  <circle cx="410" cy="308" r="4" fill="#e0a83c"/>
+  <circle cx="401" cy="288" r="3" fill="#e0a83c"/>
+  <g transform="rotate(-12 520 330)">
+    <rect x="492" y="304" width="58" height="58" rx="10" fill="#fffdf8" stroke="#2b2118" stroke-width="5"/>
+    <circle cx="511" cy="323" r="5" fill="#2b2118"/>
+    <circle cx="531" cy="343" r="5" fill="#2b2118"/>
+    <circle cx="511" cy="343" r="5" fill="#c65f3c"/>
+  </g>
+  <g transform="rotate(18 592 336)">
+    <rect x="568" y="312" width="52" height="52" rx="10" fill="#e0a83c" stroke="#2b2118" stroke-width="5"/>
+    <circle cx="585" cy="329" r="4.5" fill="#2b2118"/>
+    <circle cx="603" cy="347" r="4.5" fill="#2b2118"/>
+    <circle cx="585" cy="347" r="4.5" fill="#2b2118"/>
+    <circle cx="603" cy="329" r="4.5" fill="#2b2118"/>
+  </g>
+  <path d="M262 330v-30a46 46 0 0 1 92 0v30" fill="none" stroke="#2b2118" stroke-width="10" stroke-linecap="round"/>
+  <rect x="250" y="318" width="24" height="34" rx="10" fill="#2a7f7a"/>
+  <rect x="342" y="318" width="24" height="34" rx="10" fill="#2a7f7a"/>
+  <path d="M698 322c-26-8-34-34-20-52 20 8 28 30 20 52z" fill="#2a7f7a"/>
+  <path d="M700 322c26-10 32-36 16-52-19 10-25 32-16 52z" fill="#2a7f7a"/>
+  <path d="M682 322h40l-6 28h-28z" fill="#c65f3c"/>
+  <g transform="rotate(24 180 260)">
+    <rect x="120" y="252" width="110" height="14" rx="4" fill="#e0a83c"/>
+    <path d="M230 252l24 7-24 7z" fill="#2b2118"/>
+  </g>
+</svg>

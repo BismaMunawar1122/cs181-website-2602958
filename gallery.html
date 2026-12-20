@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse Boredom Lab experiments: filter by category or search by name.">
+  <title>Gallery | Boredom Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="images/logo.svg" alt="Boredom Lab beaker logo" width="32" height="32">
+        <span>Boredom Lab</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-intro" aria-labelledby="gallery-title">
+      <p class="eyebrow">Things to do when nothing is happening</p>
+      <h1 id="gallery-title">The experiment gallery</h1>
+      <p class="lede">Every experiment is loaded from a small JSON file. Filter them by category or search by name.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="browse-title">
+      <h2 id="browse-title">Browse the experiments</h2>
+      <ul class="checklist">
+        <li>Cards are built by JavaScript, not typed into the HTML.</li>
+        <li>Filters and search update the grid without reloading the page.</li>
+        <li>Each experiment lists a duration and a difficulty.</li>
+      </ul>
+      <div class="gallery-controls">
+        <div class="search-field">
+          <label for="search">Search experiments</label>
+          <input type="search" id="search" name="search" placeholder="e.g. kitchen, tower, story">
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter by category">
+          <button class="filter-button active" type="button" data-category="all">All</button>
+          <button class="filter-button" type="button" data-category="Create">Create</button>
+          <button class="filter-button" type="button" data-category="Play">Play</button>
+          <button class="filter-button" type="button" data-category="Explore">Explore</button>
+          <button class="filter-button" type="button" data-category="Weird">Weird</button>
+        </div>
+      </div>
+      <p class="gallery-status" id="status" role="status" aria-live="polite">Loading experiments&hellip;</p>
+      <div class="card-grid" id="card-grid"></div>
+      <noscript><p>The gallery needs JavaScript to load its experiments.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Boredom Lab &middot; Built for CS-181 Assignment 3</p>
+    <p><a href="#site-header">Back to top</a></p>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden>&#8593; Top</button>
+</body>
+</html>

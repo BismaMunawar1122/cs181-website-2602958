@@ -107,3 +107,125 @@ a:hover {
 a:active {
   color: var(--mustard);
 }
+
+/* ---------- Skip link ---------- */
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: -999px;
+  z-index: 20;
+  padding: 0.5rem 1rem;
+  color: var(--ink);
+  background-color: var(--mustard);
+  border-radius: 0 0 var(--radius-small) 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--cream);
+  border-bottom: 1px solid var(--line);
+}
+
+#site-header {
+  box-shadow: 0 1px 0 var(--line);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.6rem 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: auto;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand:link,
+.brand:visited {
+  color: var(--ink);
+}
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+}
+
+.menu-toggle,
+.theme-toggle {
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.menu-toggle:hover,
+.theme-toggle:hover {
+  color: var(--terracotta);
+  border-color: var(--terracotta);
+}
+
+#menu-toggle {
+  font-weight: 600;
+}
+
+.site-nav {
+  display: none;
+  width: 100%;
+}
+
+.site-nav.open {
+  display: block;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav > ul {
+  padding-bottom: 0.5rem;
+}
+
+.nav-list a {
+  display: block;
+  padding: 0.45rem 0.8rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: var(--radius-small);
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+  background-color: var(--line);
+}
+
+.nav-list a[aria-current="page"] {
+  color: var(--ink);
+  background-color: var(--mustard);
+}

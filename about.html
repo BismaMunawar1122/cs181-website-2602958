@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The story behind Boredom Lab: a tiny laboratory that studies boredom and prescribes experiments.">
+  <title>About | Boredom Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="images/logo.svg" alt="Boredom Lab beaker logo" width="32" height="32">
+        <span>Boredom Lab</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-intro" aria-labelledby="about-title">
+      <p class="eyebrow">Who we are</p>
+      <h1 id="about-title">About the lab</h1>
+      <p class="lede">A very small laboratory with a very large question: what exactly is boredom, and can we cure it with paper, paint and a timer?</p>
+    </section>
+
+    <section class="panel about-grid" aria-labelledby="mission-title">
+      <img src="images/about.svg" alt="Two scientists surrounded by hobby supplies in a creative lab" width="640" height="480">
+      <div>
+        <h2 id="mission-title">Our very serious mission</h2>
+        <p>The Boredom Lab started as a joke during a lecture that felt a little long. We noticed that the cure for boredom is rarely a screen - it is usually a small, slightly silly activity that you can finish in one sitting.</p>
+        <p>So we collect those activities, test them on willing volunteers (our friends), and publish the ones that survive. No app, no sign-up, no notifications: just a gallery of experiments and a timer you set yourself.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="rules-title">
+      <h2 id="rules-title">House rules</h2>
+      <ol class="steps">
+        <li>You must finish the experiment, even badly.</li>
+        <li>You may not check your phone while the timer runs.</li>
+        <li>If you get bored again, that counts as data, not failure.</li>
+        <li>Cleanup is part of the experiment.</li>
+      </ol>
+    </section>
+
+    <section class="panel" aria-labelledby="boredom-title">
+      <h2 id="boredom-title">Why boredom is not the enemy</h2>
+      <p>Boredom is an uncomfortable signal, like hunger, telling you that what you are doing is not working. Researchers think it nudges us toward new goals and creative thinking. The lab's position is simple: listen to it, then give it something better to do.</p>
+      <blockquote>
+        <p>Boredom is the dream bird that hatches the egg of experience.</p>
+        <footer>Walter Benjamin</footer>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Boredom Lab &middot; Built for CS-181 Assignment 3</p>
+    <p><a href="#site-header">Back to top</a></p>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden>&#8593; Top</button>
+</body>
+</html>

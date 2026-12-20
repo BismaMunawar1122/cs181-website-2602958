@@ -1,0 +1,6 @@
+# The assignment brief stays on my computer, not in the repo
+*.pdf
+
+# OS noise
+Thumbs.db
+.DS_Store

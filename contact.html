@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Submit your own boredom cure to Boredom Lab.">
+  <title>Contact | Boredom Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="images/logo.svg" alt="Boredom Lab beaker logo" width="32" height="32">
+        <span>Boredom Lab</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-intro" aria-labelledby="contact-title">
+      <p class="eyebrow">Talk to the lab</p>
+      <h1 id="contact-title">Submit a cure</h1>
+      <p class="lede">Found something that fixes boredom? Send it in. Our scientists read every message between naps.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="form-title">
+      <h2 id="form-title">Your experiment</h2>
+      <form class="cure-form" id="cure-form" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category" required>
+            <option value="">Choose one...</option>
+            <option value="Create">Create</option>
+            <option value="Play">Play</option>
+            <option value="Explore">Explore</option>
+            <option value="Weird">Weird</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="boredom-level">How bored were you? (1 = restless, 5 = existential)</label>
+          <input type="range" id="boredom-level" name="boredom-level" min="1" max="5" value="3">
+        </div>
+        <div class="field">
+          <label for="message">Describe your cure</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="button" type="submit">Send it to the lab</button>
+        <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="hours-title">
+      <h2 id="hours-title">Lab hours</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>When you can find us</caption>
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Hours</th>
+              <th scope="col">What happens</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday - Thursday</td><td>4 pm - 9 pm</td><td>Experiments and cleanup</td></tr>
+            <tr><td>Friday</td><td>2 pm - 10 pm</td><td>Open lab, bring snacks</td></tr>
+            <tr><td>Saturday</td><td>11 am - 6 pm</td><td>Long experiments only</td></tr>
+            <tr><td>Sunday</td><td>Closed</td><td>We are bored on purpose</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="panel-note">Write to us at <a class="text-link" href="mailto:hello@boredomlab.example">hello@boredomlab.example</a> or visit 12 Boring Street, Lahore.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Boredom Lab &middot; Built for CS-181 Assignment 3</p>
+    <p><a href="#site-header">Back to top</a></p>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden>&#8593; Top</button>
+</body>
+</html>

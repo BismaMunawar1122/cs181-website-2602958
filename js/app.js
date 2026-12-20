@@ -32,3 +32,14 @@ const yearElement = $('#year');
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
+
+/* ---------- Mobile menu ---------- */
+const menuToggle = $('#menu-toggle');
+const siteNav = $('#site-nav');
+if (menuToggle && siteNav) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = siteNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.textContent = isOpen ? 'Close' : 'Menu';
+  });
+}

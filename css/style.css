@@ -547,3 +547,113 @@ address {
 .to-top:hover {
   background-color: var(--terracotta);
 }
+
+/* ---------- Gallery ---------- */
+.gallery-controls {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.search-field {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-button {
+  padding: 0.45rem 0.9rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background-color: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filter-button:hover {
+  border-color: var(--terracotta);
+}
+
+.filter-button.active {
+  font-weight: 600;
+  background-color: var(--mustard);
+  border-color: var(--mustard);
+}
+
+.gallery-status {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+}
+
+.card-body {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem;
+}
+
+.card-category {
+  align-self: flex-start;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal);
+  background-color: rgba(42, 127, 122, 0.12);
+  border-radius: 999px;
+}
+
+.card:nth-child(odd) .card-category {
+  color: var(--terracotta);
+  background-color: rgba(198, 95, 60, 0.12);
+}
+
+.card-title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0;
+}
+
+.card-meta {
+  margin-top: auto;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}

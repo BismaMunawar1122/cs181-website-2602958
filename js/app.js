@@ -43,3 +43,25 @@ if (menuToggle && siteNav) {
     menuToggle.textContent = isOpen ? 'Close' : 'Menu';
   });
 }
+
+/* ---------- Dark mode ---------- */
+const THEME_KEY = 'boredom-lab-theme';
+const themeToggle = $('#theme-toggle');
+
+const applyTheme = (isDark) => {
+  document.body.classList.toggle('dark', isDark);
+  if (themeToggle) {
+    themeToggle.setAttribute('aria-pressed', String(isDark));
+    themeToggle.textContent = isDark ? 'Light mode' : 'Dark mode';
+  }
+};
+
+applyTheme(readStorage(THEME_KEY) === 'dark');
+
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const isDark = !document.body.classList.contains('dark');
+    applyTheme(isDark);
+    writeStorage(THEME_KEY, isDark ? 'dark' : 'light');
+  });
+}

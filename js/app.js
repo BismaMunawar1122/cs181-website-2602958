@@ -235,3 +235,13 @@ if (cureForm) {
     }
   });
 }
+
+/* ---------- Lab clock ---------- */
+const clockElement = $('#clock');
+if (clockElement) {
+  const renderClock = () => {
+    clockElement.textContent = new Date().toLocaleTimeString();
+  };
+  renderClock();
+  setInterval(renderClock, 1000);
+}

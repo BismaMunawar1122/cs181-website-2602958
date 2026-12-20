@@ -77,3 +77,84 @@ if (toTopButton) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
+
+/* ---------- Gallery: shared state ---------- */
+const galleryGrid = $('#card-grid');
+const galleryStatus = $('#status');
+const galleryState = { items: [], category: 'all', term: '' };
+
+/* ---------- Gallery: one card ---------- */
+const createCard = (item) => {
+  const card = document.createElement('article');
+  card.className = 'card';
+
+  const image = document.createElement('img');
+  image.src = `images/${item.image}`;
+  image.alt = `Illustration for the experiment "${item.name}"`;
+  image.loading = 'lazy';
+
+  const body = document.createElement('div');
+  body.className = 'card-body';
+
+  const category = document.createElement('span');
+  category.className = 'card-category';
+  category.textContent = item.category;
+
+  const title = document.createElement('h2');
+  title.className = 'card-title';
+  title.textContent = item.name;
+
+  const description = document.createElement('p');
+  description.textContent = item.description;
+
+  const meta = document.createElement('p');
+  meta.className = 'card-meta';
+  meta.textContent = `${item.duration} \u00B7 ${item.difficulty}`;
+
+  body.append(category, title, description, meta);
+  card.append(image, body);
+  return card;
+};
+
+/* ---------- Gallery: draw the current selection ---------- */
+const renderGallery = () => {
+  if (!galleryGrid || !galleryStatus) {
+    return;
+  }
+
+  const visible = galleryState.items
+    .filter((item) => galleryState.category === 'all' || item.category === galleryState.category)
+    .filter((item) => `${item.name} ${item.description}`.toLowerCase().includes(galleryState.term));
+
+  galleryGrid.textContent = '';
+
+  if (visible.length === 0) {
+    galleryStatus.textContent = 'Nothing matches yet - try another word or category.';
+    return;
+  }
+
+  galleryStatus.textContent = `Showing ${visible.length} of ${galleryState.items.length} experiments.`;
+  visible.forEach((item) => galleryGrid.append(createCard(item)));
+};
+
+/* ---------- Gallery: load the JSON data ---------- */
+const loadExperiments = async () => {
+  if (!galleryGrid) {
+    return;
+  }
+
+  try {
+    const response = await fetch('data/items.json');
+    if (!response.ok) {
+      throw new Error(`Request failed with status ${response.status}`);
+    }
+    galleryState.items = await response.json();
+    renderGallery();
+  } catch (error) {
+    if (galleryStatus) {
+      galleryStatus.textContent = 'The experiments could not be loaded. Check your connection and refresh the page.';
+    }
+  }
+};
+
+loadExperiments();

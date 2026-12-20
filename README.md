@@ -4,7 +4,7 @@ CS-181 Assignment 3 - a small website about beating boredom.
 
 **Name:** Bisma Munawar
 **Roll number:** 2602958
-**Section:** (add your section here)
+**Section:** A
 
 **Topic:** Boredom Lab - a small website that studies boredom and prescribes
 creative experiments to cure it.

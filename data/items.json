@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Five-Minute Doodle",
+    "category": "Create",
+    "duration": "5 min",
+    "difficulty": "Easy",
+    "description": "Draw the same object five times: from life, from memory, with your non-dominant hand, upside down, and however you like.",
+    "image": "item-doodle.svg"
+  },
+  {
+    "id": 2,
+    "name": "Kitchen Chemistry",
+    "category": "Create",
+    "duration": "30 min",
+    "difficulty": "Medium",
+    "description": "Cook something with five ingredients or fewer and no recipe. Taste as you go and write down what worked.",
+    "image": "item-kitchen.svg"
+  },
+  {
+    "id": 3,
+    "name": "Card Tower Challenge",
+    "category": "Play",
+    "duration": "15 min",
+    "difficulty": "Hard",
+    "description": "Build the tallest card tower you can. Measure it, knock it down, and try to beat your own record.",
+    "image": "item-tower.svg"
+  },
+  {
+    "id": 4,
+    "name": "Window Safari",
+    "category": "Explore",
+    "duration": "10 min",
+    "difficulty": "Easy",
+    "description": "Spot five different things outside your window and sketch or note each one. Birds count double.",
+    "image": "item-safari.svg"
+  },
+  {
+    "id": 5,
+    "name": "The Closet Museum",
+    "category": "Weird",
+    "duration": "20 min",
+    "difficulty": "Easy",
+    "description": "Pick three forgotten objects from your closet and arrange them like a museum exhibit. Write tiny labels for them.",
+    "image": "item-closet.svg"
+  },
+  {
+    "id": 6,
+    "name": "Tiny Story Sprint",
+    "category": "Create",
+    "duration": "12 min",
+    "difficulty": "Medium",
+    "description": "Write a short story where a kitchen appliance is the villain. Six sentences maximum, happy ending optional.",
+    "image": "item-story.svg"
+  }
+]

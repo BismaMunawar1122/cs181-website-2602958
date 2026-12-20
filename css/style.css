@@ -657,3 +657,66 @@ address {
   font-size: 0.8rem;
   color: var(--ink-soft);
 }
+
+/* ---------- Responsive: tablet ---------- */
+@media (min-width: 600px) {
+  .hero {
+    padding-top: 3rem;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-controls {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .site-nav {
+    display: block;
+    width: auto;
+  }
+
+  .nav-list {
+    flex-direction: row;
+  }
+
+  nav > ul {
+    padding-bottom: 0;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+/* ---------- Responsive: desktop ---------- */
+@media (min-width: 900px) {
+  body {
+    font-size: 1.05rem;
+  }
+
+  .hero {
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    padding: 4rem 1rem 2rem;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .header-inner {
+    flex-wrap: nowrap;
+  }
+
+  .panel {
+    padding: 2rem;
+  }
+}

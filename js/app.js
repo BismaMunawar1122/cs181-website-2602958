@@ -65,3 +65,15 @@ if (themeToggle) {
     writeStorage(THEME_KEY, isDark ? 'dark' : 'light');
   });
 }
+
+/* ---------- Back to top ---------- */
+const toTopButton = $('#to-top');
+if (toTopButton) {
+  window.addEventListener('scroll', () => {
+    toTopButton.hidden = window.scrollY < 400;
+  });
+
+  toTopButton.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}

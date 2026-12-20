@@ -511,3 +511,39 @@ textarea {
 address {
   font-style: normal;
 }
+
+/* ---------- Footer and back-to-top ---------- */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  max-width: var(--max-width);
+  margin: 2rem auto 1rem;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--line);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.to-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 0.6rem 0.9rem;
+  font: inherit;
+  color: var(--paper);
+  background-color: var(--teal);
+  border: none;
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.to-top:hover {
+  background-color: var(--terracotta);
+}

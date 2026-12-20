@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img">
+  <title>An open notebook full of doodles with a pencil</title>
+  <rect width="480" height="360" fill="#faf3e7"/>
+  <circle cx="380" cy="80" r="70" fill="#e0a83c" opacity="0.35"/>
+  <rect x="110" y="90" width="260" height="190" rx="14" fill="#fffdf8" stroke="#2b2118" stroke-width="6"/>
+  <line x1="240" y1="96" x2="240" y2="274" stroke="#2b2118" stroke-width="6"/>
+  <path d="M150 150q30-40 60 0t60 0" fill="none" stroke="#2a7f7a" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="180" cy="210" r="26" fill="none" stroke="#c65f3c" stroke-width="7"/>
+  <path d="M260 190l30 30-14 14-30-30z" fill="#e0a83c"/>
+  <line x1="150" y1="240" x2="210" y2="240" stroke="#2b2118" stroke-width="7" stroke-linecap="round"/>
+  <g transform="rotate(35 350 200)">
+    <rect x="300" y="180" width="120" height="18" rx="4" fill="#c65f3c"/>
+    <path d="M420 180l30 9-30 9z" fill="#2b2118"/>
+  </g>
+</svg>

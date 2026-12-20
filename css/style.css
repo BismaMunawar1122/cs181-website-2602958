@@ -229,3 +229,67 @@ nav > ul {
   color: var(--ink);
   background-color: var(--mustard);
 }
+
+/* ---------- Hero ---------- */
+.hero {
+  display: grid;
+  gap: 1.5rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem 1rem 1rem;
+}
+
+.hero-copy h1 {
+  margin-bottom: 0.3em;
+}
+
+.hero-image {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--paper);
+  background-color: var(--terracotta);
+  border: 2px solid var(--terracotta);
+  border-radius: 999px;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.button:link,
+.button:visited {
+  color: var(--paper);
+}
+
+.button:hover {
+  color: var(--paper);
+  background-color: var(--terracotta-dark);
+  border-color: var(--terracotta-dark);
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--mustard);
+  outline-offset: 2px;
+}
+
+.text-link {
+  font-weight: 600;
+}

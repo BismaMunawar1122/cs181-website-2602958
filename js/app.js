@@ -158,3 +158,13 @@ const loadExperiments = async () => {
 };
 
 loadExperiments();
+
+/* ---------- Gallery: category filters ---------- */
+const filterButtons = $$('.filter-button');
+filterButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    galleryState.category = button.dataset.category;
+    filterButtons.forEach((other) => other.classList.toggle('active', other === button));
+    renderGallery();
+  });
+});

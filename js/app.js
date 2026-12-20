@@ -177,3 +177,61 @@ if (searchInput) {
     renderGallery();
   });
 }
+
+/* ---------- Contact form validation ---------- */
+const cureForm = $('#cure-form');
+if (cureForm) {
+  const feedback = $('#form-feedback');
+  const nameInput = $('#name');
+  const emailInput = $('#email');
+  const categorySelect = $('#category');
+  const messageInput = $('#message');
+  const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  const showFeedback = (errors) => {
+    feedback.textContent = '';
+    feedback.className = 'form-feedback';
+
+    if (errors.length === 0) {
+      feedback.classList.add('success');
+      feedback.textContent = 'Thank you! Your cure has been logged for review.';
+      return;
+    }
+
+    feedback.classList.add('error');
+    feedback.textContent = 'Please fix these before sending:';
+
+    const list = document.createElement('ul');
+    errors.forEach((error) => {
+      const line = document.createElement('li');
+      line.textContent = error;
+      list.append(line);
+    });
+    feedback.append(list);
+  };
+
+  cureForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    const errors = [];
+
+    if (nameInput.value.trim() === '') {
+      errors.push('Tell us your name.');
+    }
+    if (!EMAIL_PATTERN.test(emailInput.value.trim())) {
+      errors.push('That email address does not look valid.');
+    }
+    if (categorySelect.value === '') {
+      errors.push('Pick a category for your cure.');
+    }
+    if (messageInput.value.trim().length < 10) {
+      errors.push('Describe your cure in at least 10 characters.');
+    }
+
+    showFeedback(errors);
+
+    if (errors.length === 0) {
+      cureForm.reset();
+    }
+  });
+}
